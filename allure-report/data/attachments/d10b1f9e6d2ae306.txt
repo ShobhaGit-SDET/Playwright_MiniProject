@@ -1,0 +1,7 @@
+[2026-10-17T10:19:30.041Z] [INFO] === Starting Mini Capstone Project Test Suite ===
+[2026-10-17T10:19:30.041Z] [INFO] Testing JSONPlaceholder API: /posts and /users resources
+[2026-10-17T10:19:30.103Z] [INFO] Preparing posts tests...
+[2026-10-17T10:19:30.104Z] [INFO] Test: GET /posts - Retrieve all posts
+[2026-10-17T10:19:30.104Z] [INFO] Fetching all posts...
+[2026-10-17T10:19:30.591Z] [INFO] GET /posts - Status: 200
+[2026-10-17T10:19:30.610Z] [SUCCESS] Retrieved 100 posts

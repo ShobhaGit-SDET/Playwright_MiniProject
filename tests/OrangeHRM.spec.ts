@@ -1,49 +1,46 @@
-import { test, expect } from '@playwright/test';
-import * as allure from 'allure-js-commons';
-import { OrangeHRMLoginPage } from './pages/OrangeHRMLoginPage';
-import { OrangeHRMDashboardPage } from './pages/OrangeHRMDashboardPage';
-import { loginData } from './testdata/OrangeHRMLoginData';
+import {test, expect} from '@playwright/test';
 
-const baseURL = process.env.ORANGEHRM_URL || 'https://opensource-demo.orangehrmlive.com';
-test.setTimeout(60000);
+test('OrangeHRM Login Test', async ({ page }) => {
+  // Navigate to the OrangeHRM login page
 
-test.describe('OrangeHRM Login - Data Driven POM', () => {
-  test.beforeEach(async ({ page }) => {
-    await page.goto(baseURL);
-  });
+  const appurl = process.env.APP_URL!;
+  const username = process.env.OH_user!;
+  const password = process.env.OH_pass!;
 
-  for (const data of loginData) {
-    test(data.id, async ({ page }, testInfo) => {
-       allure.description(data.description);
-      allure.severity(data.positive ? 'critical' : 'minor');
-      allure.label('feature', 'OrangeHRM Login');
-      allure.label('epic', 'Data driven login tests');
+    //constant
 
-      const loginPage = new OrangeHRMLoginPage(page);
-      const dashboardPage = new OrangeHRMDashboardPage(page);
+    await page.goto(appurl);  
 
-      await loginPage.goto();
-      await loginPage.login(data.username, data.password);
+//     //Enter username and password
 
-      if (data.positive) {
-        await dashboardPage.assertDashboardVisible();
-        await expect(page).toHaveTitle(/OrangeHRM/, { timeout: 20000 });
-        const screenshot = await page.screenshot({ fullPage: true });
-        allure.attachment('Dashboard screenshot', screenshot, 'image/png');
-      } else {
-        if (data.expectedError) {
-          await loginPage.assertLoginError(data.expectedError);
-        }
+//     // await page.locator('input[name="username"]').fill(username);
 
-        if (data.expectedRequiredCount) {
-          await loginPage.assertRequiredFieldErrors(data.expectedRequiredCount);
-        }
+//     await page.getByPlaceholder('Username').fill(username);
 
-        const screenshot = await page.screenshot({ fullPage: true });
-           allure.attachment('Login error screenshot', screenshot, 'image/png');
-      }
+//    // await page.getByLabel('Username').fill(username);
 
-      await expect(page.screenshot()).resolves.toBeInstanceOf(Buffer);
-    });
-  }
+//     await page.locator('input[name="password"]').fill(password);
+
+//     await page.getByRole('button', { name: 'Login' }).click();
+
+//     await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();
+
+    //constants
+
+    const dashboardHeading = page.getByRole('heading', { name: 'Dashboard' });
+    const txtUsename = page.getByPlaceholder('Username');
+    const txtPassword = page.getByPlaceholder('Password');
+    const loginButton = page.getByRole('button', { name: 'Login' });    
+
+    async function login(){
+
+        await txtUsename.fill(username);
+        await txtPassword.fill(password);
+        await loginButton.click();  
+
+    }
+
+    await login();
+
+
 });

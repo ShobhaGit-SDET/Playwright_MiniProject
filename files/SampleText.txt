@@ -1,0 +1,3 @@
+This is a sample file for Playwright file upload testing.
+Line 2: used to verify upload success.
+Line 3: includes dummy content.

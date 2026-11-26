@@ -1,0 +1,4 @@
+[2026-10-17T10:19:31.712Z] [INFO] Test: Handle non-existent post
+[2026-10-17T10:19:31.712Z] [INFO] Fetching post with ID: 999999
+[2026-10-17T10:19:32.001Z] [INFO] GET /posts/999999 - Status: 404
+[2026-10-17T10:19:32.046Z] [SUCCESS] === Mini Capstone Project Test Suite Completed ===

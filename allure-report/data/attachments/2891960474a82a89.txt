@@ -1,0 +1,5 @@
+[2026-10-17T10:19:31.195Z] [INFO] Preparing users tests...
+[2026-10-17T10:19:31.196Z] [INFO] Test: GET /users/:id - Retrieve user by ID
+[2026-10-17T10:19:31.196Z] [INFO] Fetching user with ID: 1
+[2026-10-17T10:19:31.511Z] [INFO] GET /users/1 - Status: 200
+[2026-10-17T10:19:31.520Z] [SUCCESS] User 1 retrieved successfully

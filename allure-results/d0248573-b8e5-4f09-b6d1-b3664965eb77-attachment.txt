@@ -1,0 +1,3 @@
+Method: GET
+URL: https://jsonplaceholder.typicode.com/posts/12
+..................

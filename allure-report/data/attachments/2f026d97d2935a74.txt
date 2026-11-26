@@ -1,0 +1,7 @@
+[2026-10-17T10:19:30.376Z] [INFO] === Starting Mini Capstone Project Test Suite ===
+[2026-10-17T10:19:30.377Z] [INFO] Testing JSONPlaceholder API: /posts and /users resources
+[2026-10-17T10:19:30.409Z] [INFO] Preparing posts tests...
+[2026-10-17T10:19:30.413Z] [INFO] Test: DELETE /posts/:id - Delete post
+[2026-10-17T10:19:30.414Z] [INFO] Deleting post with ID: 1
+[2026-10-17T10:19:30.818Z] [INFO] DELETE /posts/1 - Status: 200
+[2026-10-17T10:19:30.823Z] [SUCCESS] Post 1 deleted successfully

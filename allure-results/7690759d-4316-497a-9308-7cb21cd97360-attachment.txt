@@ -1,0 +1,6 @@
+[2026-10-17T10:38:59.533Z] [INFO] Preparing posts tests...
+[2026-10-17T10:38:59.533Z] [INFO] Test: PUT /posts/:id - Update post
+[2026-10-17T10:38:59.534Z] [INFO] Updating post with ID: 1
+[2026-10-17T10:39:00.214Z] [INFO] PUT /posts/1 - Status: 200
+[2026-10-17T10:39:00.218Z] [SUCCESS] Post 1 updated successfully
+[2026-10-17T10:39:00.241Z] [SUCCESS] === Mini Capstone Project Test Suite Completed ===

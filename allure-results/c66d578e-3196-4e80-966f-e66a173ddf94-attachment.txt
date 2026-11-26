@@ -1,0 +1,6 @@
+Created post: {
+  "title": "foo1",
+  "body": "bar1",
+  "userId": 2,
+  "id": 101
+}

@@ -1,0 +1,2 @@
+Confirm dialog: Do you really want to delete this Customer?
+Simple alert: Customer Successfully Delete!

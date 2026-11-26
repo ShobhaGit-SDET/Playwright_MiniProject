@@ -1,0 +1,5 @@
+[2026-10-17T10:39:00.661Z] [INFO] Preparing users tests...
+[2026-10-17T10:39:00.662Z] [INFO] Test: DELETE /users/:id - Delete user
+[2026-10-17T10:39:00.662Z] [INFO] Deleting user with ID: 1
+[2026-10-17T10:39:01.447Z] [INFO] DELETE /users/1 - Status: 200
+[2026-10-17T10:39:01.449Z] [SUCCESS] User 1 deleted successfully

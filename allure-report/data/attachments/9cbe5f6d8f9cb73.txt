@@ -1,0 +1,1 @@
+✓ Found 10 posts for userId=1

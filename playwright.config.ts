@@ -24,21 +24,14 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: [
-
-    ['html', { outputFolder: 'playwright-report', open: 'never' }],
+  reporter: [ 
+     ['html', { outputFolder: 'playwright-report', open: 'never' }],
     ['junit', { outputFile: 'test-results/junit.xml' }],
     ['json', { outputFile: 'test-results/results.json' }],
     ['list'],
-    ['line'],
-    ['allure-playwright', {
-      detail: true,
-      resultsDir: 'allure-results',
-      environmentInfo: {
-        os: process.platform,
-        node_version: process.version,
-      }
-    }]
+    ['line'],   
+    ['allure-playwright']   
+   
   ],
   /* Timeout configuration */
   timeout: 30000,
@@ -49,6 +42,8 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
+    viewport : null,
+    launchOptions: {slowMo: 3000},
 
     /* Allow API requests to HTTPS endpoints with certificate quirks during local testing. */
     ignoreHTTPSErrors: true,
@@ -62,18 +57,18 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-    // {
-    //   name: 'chromium',
-    //   use: { ...devices['Desktop Chrome'] },
-    // },
-
     {
-      name: 'Microsoft Edge',
-      use: { ...devices['Desktop Edge'],
-              channel: 'msedge',
-              headless: false
-      },
-    }
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
+
+    // {
+    //   name: 'Microsoft Edge',
+    //   use: { ...devices['Desktop Edge'],
+    //           channel: 'msedge',
+    //           headless: false
+    //   },
+    // }
 
     // {
     //   name: 'firefox',

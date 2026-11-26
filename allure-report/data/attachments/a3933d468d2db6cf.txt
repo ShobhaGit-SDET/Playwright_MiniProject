@@ -1,0 +1,5 @@
+[2026-10-17T10:19:30.825Z] [INFO] Preparing posts tests...
+[2026-10-17T10:19:30.825Z] [INFO] Test: GET /posts?userId=:id - Retrieve posts by user ID
+[2026-10-17T10:19:30.826Z] [INFO] Fetching posts for user: 1
+[2026-10-17T10:19:30.898Z] [INFO] GET /posts?userId=1 - Status: 200
+[2026-10-17T10:19:31.032Z] [SUCCESS] Retrieved 10 posts for user 1

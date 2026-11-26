@@ -1,0 +1,5 @@
+Clicked Open Modal button
+Modal is visible
+Modal header: Modal content
+Clicked Close button
+Modal is closed

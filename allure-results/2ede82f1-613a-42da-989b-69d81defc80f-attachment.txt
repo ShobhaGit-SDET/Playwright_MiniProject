@@ -1,0 +1,6 @@
+[2026-10-17T10:39:00.065Z] [INFO] Preparing users tests...
+[2026-10-17T10:39:00.065Z] [INFO] Test: POST /users - Create new user
+[2026-10-17T10:39:00.066Z] [INFO] Creating new user...
+[2026-10-17T10:39:00.351Z] [INFO] POST /users - Status: 201
+[2026-10-17T10:39:00.355Z] [SUCCESS] User created with ID: 11
+[2026-10-17T10:39:00.368Z] [SUCCESS] === Mini Capstone Project Test Suite Completed ===

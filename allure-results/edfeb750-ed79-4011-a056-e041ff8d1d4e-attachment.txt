@@ -1,0 +1,7 @@
+[2026-10-17T10:38:59.673Z] [INFO] === Starting Mini Capstone Project Test Suite ===
+[2026-10-17T10:38:59.674Z] [INFO] Testing JSONPlaceholder API: /posts and /users resources
+[2026-10-17T10:38:59.703Z] [INFO] Preparing users tests...
+[2026-10-17T10:38:59.704Z] [INFO] Test: PUT /users/:id - Update user
+[2026-10-17T10:38:59.704Z] [INFO] Updating user with ID: 1
+[2026-10-17T10:39:00.627Z] [INFO] PUT /users/1 - Status: 200
+[2026-10-17T10:39:00.634Z] [SUCCESS] User 1 updated successfully

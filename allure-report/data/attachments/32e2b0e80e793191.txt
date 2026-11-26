@@ -1,0 +1,6 @@
+[2026-10-17T10:19:31.179Z] [INFO] === Starting Mini Capstone Project Test Suite ===
+[2026-10-17T10:19:31.180Z] [INFO] Testing JSONPlaceholder API: /posts and /users resources
+[2026-10-17T10:19:31.263Z] [INFO] Test: User structure validation
+[2026-10-17T10:19:31.263Z] [INFO] Fetching user with ID: 1
+[2026-10-17T10:19:31.674Z] [INFO] GET /users/1 - Status: 200
+[2026-10-17T10:19:31.676Z] [SUCCESS] User validation test passed

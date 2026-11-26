@@ -1,0 +1,2832 @@
+{
+  "runs": [],
+  "tests": {
+    "[chromium] APIkeyAuth.spec.ts::API Key Authorization Examples › [API Key - Header] Postman Echo reflects header key": [
+      {
+        "passed": true,
+        "duration": 702,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 568,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 683,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 647,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 630,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] APIkeyAuth.spec.ts::API Key Authorization Examples › [API Key - Query] Postman Echo reflects query key": [
+      {
+        "passed": true,
+        "duration": 604,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 532,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 630,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 643,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 610,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] BasicAuth.spec.ts::[Basic Auth - Success] Postman Echo basic auth with correct credentials": [
+      {
+        "passed": false,
+        "duration": 562,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 620,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 639,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 633,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 715,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] BasicAuth.spec.ts::[Basic Auth - Failure] Postman Echo basic auth with WRONG credentials should be 401": [
+      {
+        "passed": true,
+        "duration": 290,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 279,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 299,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 306,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 493,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] BasicAuth.spec.ts::[Basic Auth - Missing Header] Postman Echo should respond 401 when Authorization header is absent": [
+      {
+        "passed": true,
+        "duration": 287,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 264,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 306,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 305,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 272,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] DDT/datadrivenusingcsv.spec.ts::Data Driven Testing using CSV › Traversing the test data row 1": [
+      {
+        "passed": true,
+        "duration": 515,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1014,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 817,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 470,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 464,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] DDT/datadrivenusingcsv.spec.ts::Data Driven Testing using CSV › Traversing the test data row 3": [
+      {
+        "passed": true,
+        "duration": 306,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 960,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 279,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 319,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 986,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] DDT/datadrivenusingcsv.spec.ts::Data Driven Testing using CSV › Traversing the test data row 2": [
+      {
+        "passed": true,
+        "duration": 959,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 528,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 455,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 509,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 313,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] dotenv_file_entries.spec.ts::Test name": [
+      {
+        "passed": false,
+        "duration": 53,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 30,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 26,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 41,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 42,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] createresource.spec.ts::JSONPlaceholder - Create resource › POST /posts - should create a new post successfully": [
+      {
+        "passed": true,
+        "duration": 555,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 809,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 891,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 495,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 721,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] fixtureDemo.spec.ts::fixture1": [
+      {
+        "passed": true,
+        "duration": 13212,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 7626,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 7270,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4604,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 8386,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] fixtureDemo.spec.ts::fixture2": [
+      {
+        "passed": true,
+        "duration": 19300,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 10535,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 10326,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 2414,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 9793,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts/:id - should fetch a single post successfully": [
+      {
+        "passed": true,
+        "duration": 363,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 133,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 264,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 103,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts/:id - should handle non-existent post": [
+      {
+        "passed": false,
+        "duration": 379,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 413,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 129,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 359,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] AlertEvents.spec.ts::Alerts Example": [
+      {
+        "passed": true,
+        "duration": 23518,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 23030,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 23752,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 8035,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 23715,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts/:id - should fetch multiple posts": [
+      {
+        "passed": true,
+        "duration": 1043,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 704,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 206,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 724,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts/:id - should validate response headers": [
+      {
+        "passed": true,
+        "duration": 252,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 321,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 170,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 431,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] FileUpload.spec.ts::File Upload Test": [
+      {
+        "passed": true,
+        "duration": 25033,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 15372,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 15263,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 2427,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 14989,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts?userId=1 - should fetch posts filtered by userId": [
+      {
+        "passed": true,
+        "duration": 378,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 293,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 102,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 327,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Advanced Post Tests › should measure response time": [
+      {
+        "passed": true,
+        "duration": 96,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 63,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 61,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 69,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Advanced Post Tests › should fetch and validate post with TypeScript types": [
+      {
+        "passed": true,
+        "duration": 209,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 77,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 59,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 68,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Posts Resource › GET /posts - should fetch all posts": [
+      {
+        "passed": true,
+        "duration": 383,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 323,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 91,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 372,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] getresource.spec.ts::JSONPlaceholder - Advanced Post Tests › should compare multiple posts": [
+      {
+        "passed": true,
+        "duration": 251,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 197,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 195,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 182,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] listresource.spec.ts::JSONPlaceholder - Listing resources › GET /posts - should list all posts successfully": [
+      {
+        "passed": true,
+        "duration": 132,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 102,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 88,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 104,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › GET /posts - should retrieve all posts": [
+      {
+        "passed": true,
+        "duration": 510,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 184,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 156,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 171,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › GET /posts/:id - should retrieve post by ID": [
+      {
+        "passed": true,
+        "duration": 110,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 74,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 79,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 72,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › DELETE /posts/:id - should delete a post": [
+      {
+        "passed": true,
+        "duration": 415,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 350,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 262,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 348,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › SKIP: Test to demonstrate skip functionality": [
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": true,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › GET /posts?userId=:id - should retrieve posts by user ID": [
+      {
+        "passed": true,
+        "duration": 209,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 404,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 139,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 143,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] frames.spec.ts::Frame Handling Test": [
+      {
+        "passed": true,
+        "duration": 10779,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 9857,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 9722,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 10919,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Users Resource Tests › GET /users - should retrieve all users": [
+      {
+        "passed": true,
+        "duration": 302,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 305,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 79,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 108,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Users Resource Tests › GET /users/:id - should retrieve user by ID": [
+      {
+        "passed": true,
+        "duration": 327,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 82,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 79,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 89,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Users Resource Tests › PUT /users/:id - should update an existing user": [
+      {
+        "passed": true,
+        "duration": 943,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 741,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 871,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 820,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Data Validation Tests › should validate user structure": [
+      {
+        "passed": true,
+        "duration": 416,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 66,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 151,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 68,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Users Resource Tests › POST /users - should create a new user": [
+      {
+        "passed": true,
+        "duration": 290,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 285,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 292,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 325,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › POST /posts - should create a new post": [
+      {
+        "passed": true,
+        "duration": 824,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 316,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 702,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 324,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Users Resource Tests › DELETE /users/:id - should delete a user": [
+      {
+        "passed": true,
+        "duration": 824,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 686,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 754,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 260,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Data Validation Tests › should validate email format": [
+      {
+        "passed": true,
+        "duration": 5,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 6,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 3,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 3,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Posts Resource Tests › PUT /posts/:id - should update an existing post": [
+      {
+        "passed": true,
+        "duration": 799,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 833,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 788,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 801,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Data Validation Tests › should validate URL format": [
+      {
+        "passed": true,
+        "duration": 8,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 45,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 3,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Data Validation Tests › should validate post structure": [
+      {
+        "passed": true,
+        "duration": 327,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 67,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 59,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 77,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Modelslike_POJO/GetAllPost.spec.ts::Get All Posts": [
+      {
+        "passed": false,
+        "duration": 60,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 358,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 38,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 87,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Error Handling Tests › should handle non-existent post gracefully": [
+      {
+        "passed": false,
+        "duration": 298,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 61,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 73,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 330,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Modelslike_POJO/post.spec.ts::Get Post": [
+      {
+        "passed": false,
+        "duration": 135,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 87,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 56,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 102,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Modelslike_POJO/postUsingInterface.spec.ts::Create Post": [
+      {
+        "passed": false,
+        "duration": 126,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 56,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 74,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 142,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] MiniCapstoneProject.spec.ts::JSONPlaceholder API - Mini Capstone Project › Error Handling Tests › should handle non-existent user gracefully": [
+      {
+        "passed": false,
+        "duration": 406,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 367,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 389,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 276,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Modelslike_POJO/TraverseResponseArray.spec.ts::Print First Five Titles": [
+      {
+        "passed": false,
+        "duration": 89,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 74,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 120,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 72,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Modelslike_POJO/Validate_fields.spec.ts::Validate Post Details": [
+      {
+        "passed": false,
+        "duration": 87,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 61,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 66,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 63,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Network_intercept.spec.ts::Observe API request": [
+      {
+        "passed": true,
+        "duration": 5236,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4147,
+        "timestamp": "2026-10-17T10:21:43.955Z",
+        "runId": "run-1792232498432",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4810,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 5663,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4803,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] SamplePage.spec.ts::Sample Page - HTML form and layout tests › positive: successful login with valid credentials": [
+      {
+        "passed": false,
+        "duration": 4699,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4186,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 5538,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4353,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] SamplePage.spec.ts::Sample Page - HTML form and layout tests › negative: missing username and password shows validation": [
+      {
+        "passed": false,
+        "duration": 5338,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 1447,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 62,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4621,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] SamplePage.spec.ts::Sample Page - HTML form and layout tests › negative: invalid credentials shows invalid credentials error": [
+      {
+        "passed": false,
+        "duration": 5297,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4830,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Model.spec.ts::Modal Open, Validate, and Close Example": [
+      {
+        "passed": true,
+        "duration": 22194,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 11024,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 12377,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 21772,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orangehrm.spec.ts::OrangeHRM Login Test": [
+      {
+        "passed": true,
+        "duration": 18227,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 5889,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 5569,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 19908,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] SamplePage.spec.ts::Sample Page - HTML form and layout tests › positive: verbose mode logs authentication events": [
+      {
+        "passed": false,
+        "duration": 6026,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4230,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] SamplePage.spec.ts::Sample Page - HTML form and layout tests › negative: clear button resets fields and messages": [
+      {
+        "passed": false,
+        "duration": 5560,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 4923,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] sampletest.spec.ts::Login to Sauce Demo": [
+      {
+        "passed": true,
+        "duration": 16262,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 15570,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] storagestate.spec.ts::logs in and saves storage state": [
+      {
+        "passed": true,
+        "duration": 16343,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 16270,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] UI_Basics/basic_elements.spec.ts::basic elements": [
+      {
+        "passed": true,
+        "duration": 16219,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 16327,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] UI_Basics/UI_basics.spec.ts::UI Basics": [
+      {
+        "passed": true,
+        "duration": 5517,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 5498,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] storagestate.spec.ts::uses the saved storage state to access the dashboard": [
+      {
+        "passed": true,
+        "duration": 11861,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 10997,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] UI_Basics/browserCommands.spec.ts::browser commands": [
+      {
+        "passed": true,
+        "duration": 23978,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 23683,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] UI_Basics/codegen.spec.ts::test": [
+      {
+        "passed": true,
+        "duration": 25297,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 26935,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] utils/AlertHandling.spec.ts::Handle alert, confirm, and prompt dialogs": [
+      {
+        "passed": true,
+        "duration": 16623,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 17591,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Windows.spec.ts::Handle new Tab": [
+      {
+        "passed": false,
+        "duration": 14724,
+        "timestamp": "2026-10-17T10:20:41.252Z",
+        "runId": "run-1792232339413",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:24:18.322Z",
+        "runId": "run-1792232618628",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:22.031Z",
+        "runId": "run-1792232742748",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-10-17T10:26:39.763Z",
+        "runId": "run-1792232784261",
+        "skipped": true,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 15214,
+        "timestamp": "2026-10-17T10:28:37.075Z",
+        "runId": "run-1792232825449",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1792232339413",
+      "timestamp": "2026-10-17T10:18:59.413Z",
+      "total": 65,
+      "passed": 48,
+      "failed": 16,
+      "skipped": 1,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 101838,
+      "passRate": 74,
+      "stabilityGrade": "A"
+    },
+    {
+      "runId": "run-1792232498432",
+      "timestamp": "2026-10-17T10:21:38.432Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 5522,
+      "passRate": 100,
+      "stabilityGrade": "A"
+    },
+    {
+      "runId": "run-1792232618628",
+      "timestamp": "2026-10-17T10:23:38.628Z",
+      "total": 65,
+      "passed": 38,
+      "failed": 11,
+      "skipped": 16,
+      "flaky": 0,
+      "slow": 3,
+      "duration": 39693,
+      "passRate": 58,
+      "stabilityGrade": "B"
+    },
+    {
+      "runId": "run-1792232742748",
+      "timestamp": "2026-10-17T10:25:42.748Z",
+      "total": 65,
+      "passed": 38,
+      "failed": 11,
+      "skipped": 16,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 39283,
+      "passRate": 58,
+      "stabilityGrade": "B"
+    },
+    {
+      "runId": "run-1792232784261",
+      "timestamp": "2026-10-17T10:26:24.261Z",
+      "total": 65,
+      "passed": 8,
+      "failed": 2,
+      "skipped": 55,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 15497,
+      "passRate": 12,
+      "stabilityGrade": "A"
+    },
+    {
+      "runId": "run-1792232825449",
+      "timestamp": "2026-10-17T10:27:05.449Z",
+      "total": 65,
+      "passed": 48,
+      "failed": 16,
+      "skipped": 1,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 91624,
+      "passRate": 74,
+      "stabilityGrade": "B"
+    }
+  ],
+  "forecasts": {
+    "run-1792232339413": {},
+    "run-1792232498432": {},
+    "run-1792232618628": {},
+    "run-1792232742748": {},
+    "run-1792232784261": {},
+    "run-1792232825449": {}
+  },
+  "runFiles": {}
+}

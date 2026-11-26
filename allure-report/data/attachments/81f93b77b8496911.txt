@@ -1,0 +1,3 @@
+Clicked Open Modal button
+Modal is visible
+Modal header: Modal content

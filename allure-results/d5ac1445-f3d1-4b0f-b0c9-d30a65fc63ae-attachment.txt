@@ -1,0 +1,6 @@
+[2026-10-17T10:39:02.280Z] [INFO] === Starting Mini Capstone Project Test Suite ===
+[2026-10-17T10:39:02.284Z] [INFO] Testing JSONPlaceholder API: /posts and /users resources
+[2026-10-17T10:39:02.327Z] [INFO] Test: Handle non-existent user
+[2026-10-17T10:39:02.327Z] [INFO] Fetching user with ID: 999999
+[2026-10-17T10:39:02.683Z] [INFO] GET /users/999999 - Status: 404
+[2026-10-17T10:39:02.731Z] [SUCCESS] === Mini Capstone Project Test Suite Completed ===

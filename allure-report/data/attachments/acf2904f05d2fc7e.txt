@@ -1,0 +1,10 @@
+Page title is : Wallchart Validation Suite
+dailog type is : alert
+dailog message is : You double clicked me..
+Event Handeled for Simple Alert
+dailog type is : confirm
+dailog message is : Do you wish to proceed?
+Event Handeled for Confirm Alert
+dailog type is : prompt
+dailog message is : What is your name
+Event Handeled for Prompt Alert

@@ -20,7 +20,7 @@
     "tests/**/*",
     "utils/**/*",
     "playwright.config.ts"
-  ],
+, "models/pages", "playwright-report/testdata"  ],
   "exclude": [
     "node_modules",
     "dist",

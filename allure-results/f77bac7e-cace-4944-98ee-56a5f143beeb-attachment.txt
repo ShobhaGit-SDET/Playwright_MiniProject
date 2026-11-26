@@ -1,0 +1,3 @@
+Page title is : Wallchart Validation Suite
+dailog type is : alert
+dailog message is : You double clicked me..

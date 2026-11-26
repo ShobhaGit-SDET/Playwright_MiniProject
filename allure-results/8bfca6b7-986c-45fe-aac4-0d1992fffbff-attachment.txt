@@ -1,0 +1,5 @@
+[2026-10-17T10:19:32.567Z] [INFO] Test: Post structure validation
+[2026-10-17T10:19:32.567Z] [INFO] Fetching post with ID: 1
+[2026-10-17T10:19:32.890Z] [INFO] GET /posts/1 - Status: 200
+[2026-10-17T10:19:32.892Z] [SUCCESS] Post validation test passed
+[2026-10-17T10:19:32.916Z] [SUCCESS] === Mini Capstone Project Test Suite Completed ===
